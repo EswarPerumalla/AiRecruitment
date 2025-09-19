@@ -1,0 +1,14 @@
+# Python dependencies
+streamlit
+streamlit-audiorecorder
+pydub
+numpy
+matplotlib
+pandas
+ollama
+openai-whisper
+PyPDF2
+
+# Note: FFmpeg is also required for audio processing
+# Run install_ffmpeg.bat to install FFmpeg automatically
+# Or download from https://ffmpeg.org/download.html
